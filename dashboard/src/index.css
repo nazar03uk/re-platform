@@ -1,0 +1,55 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+  color: #e8eaed;
+  background: #0f1419;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+.card {
+  background: #1a2332;
+  border: 1px solid #2d3a4f;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.score {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.score.high {
+  color: #22c55e;
+}
+.score.mid {
+  color: #eab308;
+}
+.score.low {
+  color: #ef4444;
+}
